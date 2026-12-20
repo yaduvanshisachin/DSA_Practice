@@ -3,5 +3,13 @@
     // Hover to view descriptions of existing attributes.
     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
-    "configurations": []
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Leetcode84",
+            "request": "launch",
+            "mainClass": "Leetcode84",
+            "projectName": "DSA_Practice_e1c90128"
+        }
+    ]
 }
