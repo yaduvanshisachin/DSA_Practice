@@ -23,10 +23,6 @@ public class Test {
         while(it.hasNext()) {
             System.out.println(it.next());
         }
-
-
-
-
     }
 }
 
